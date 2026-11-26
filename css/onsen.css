@@ -1,0 +1,85 @@
+* {
+    font-family: "游明朝", serif;
+}
+
+.onsen-top h1 {
+    margin-top: 32px;
+    margin-bottom: 32px;
+    color: #2e7d32;
+    text-align: center;
+}
+
+.onsen-one img {
+    margin-top: 16px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.onsen-top-inner {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.onsen-top-img {
+    flex: 0 0 50%;
+}
+
+.onsen-top-img img {
+    width: 500px;
+    height: 300px;
+    display: block;
+    margin-left: 80px;
+}
+
+.onsen-text {
+    flex: 1;
+    margin-right: 64px;
+}
+
+/* プラン */
+.plan-list {
+    list-style: none;
+    display: flex;
+    gap: 40px 31px;
+    max-width: 832px;
+    margin: 48px auto;
+    padding: 0 16px;
+}
+
+.plan-card {
+    width: 200px;
+    border: 1px solid #4f7a4f;
+    display: flex;
+    flex-direction: column;
+}
+
+.plan-card-img img {
+    height: 142px;
+    width: 200px;
+    background-color: #e5e5e5;
+}
+
+.plan-card-img {
+    height: 142px;
+    width: 200px;
+    background-color: #e5e5e5;
+}
+
+.plan-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* タイトル */
+.plan-card-title {
+    flex: 1;
+    padding: 8px;
+    font-family: "游明朝", serif;
+    font-size: 17px;
+    text-align: center;
+}
