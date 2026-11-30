@@ -10,7 +10,6 @@
 }
 
 .onsen-one img {
-    margin-top: 16px;
     width: 100%;
     height: 300px;
     object-fit: cover;
@@ -44,7 +43,7 @@
     list-style: none;
     display: flex;
     gap: 40px 31px;
-    max-width: 832px;
+    max-width: 925px;
     margin: 48px auto;
     padding: 0 16px;
 }
@@ -82,4 +81,95 @@
     font-family: "游明朝", serif;
     font-size: 17px;
     text-align: center;
+}
+
+/* 館内map */
+.onsen-map {
+    padding: 0 20px;
+}
+
+.onsen-map img {
+    width: 960px;
+    height: 520px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 16px;
+}
+
+/* 温泉種類的なの */
+.onsen-list {
+    margin-top: 108px;
+    margin-bottom: 24px;
+    padding: 0 40px;
+}
+
+.onsen-list-inner {
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    max-width: 1040px;
+    margin: 0 auto 80px;
+}
+
+/* 2枚目を画像とテキストの位置を逆にする */
+.onsen-list-inner:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.onsen-list-img {
+    flex: 0 0 500px;
+}
+
+.onsen-list-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.onsen-list-text {
+    flex: 1;
+}
+
+.onsen-list-title {
+    color: #2e7d32;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.onsen-list-detail {
+    margin-top: 32px;
+}
+
+.onsen-detail-btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: #2e7d32;
+    background: #FFF;
+    border: 1px solid rgb(132, 171, 158);
+    border-radius: 4px;
+    margin: 20px auto 0;
+    padding: 10px 16px;
+    width: 30%;
+    min-width: 180px;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+}
+
+.lounge {
+    margin: 0 128px;
+}
+
+.lounge h2 {
+    color: #2e7d32;
+    border-bottom: 3px dotted #2e7d32;
+}
+
+.lounge img {
+    margin-top: 24px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center center;
 }
