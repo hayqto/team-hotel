@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    margin-bottom: 40px;
+    margin-bottom: 150px;
 }
 
 h1 {
@@ -12,17 +12,19 @@ h1 {
 img {
     width: 60%;
     height: auto;
+
 }
 
 .access {
     flex: 1;
     font-weight: bold;
-    font-size: 20px;
+    font-size: 15px;
+    font-family: "游明朝", serif;
 }
 
 iframe {
     width: 100%;
-    margin-bottom: 40px;
+    margin-bottom: 150px;
 }
 
 section {
@@ -31,6 +33,7 @@ section {
 
 .spot {
     text-align: center;
+    margin-top: 150px;
 }
 
 .kanko {
@@ -38,8 +41,8 @@ section {
     display: inline-block;
     margin: 0 0.5% 20px;
     box-sizing: border-box;
-    align-items: center;
     text-align: left;
+    vertical-align: top;
 }
 
 /* 駐車場の画像 */
@@ -52,4 +55,21 @@ section {
 .kanko-list {
     display: block;
     width: 100%;
+}
+
+.kanko-access {
+    font-family: "游明朝", serif;
+}
+
+.section-title {
+    border-top: 1px solid #d5ddd3;
+}
+
+.inside-navi {
+    width: 80%;
+    display: inline-block;
+    margin: 0 0.5% 20px;
+    box-sizing: border-box;
+    text-align: left;
+    vertical-align: top;
 }
