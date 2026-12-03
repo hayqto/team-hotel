@@ -45,7 +45,6 @@ section {
     vertical-align: top;
 }
 
-/* 駐車場の画像 */
 .kanko-list img {
     width: 100%;
     height: 240px;
@@ -61,10 +60,6 @@ section {
     font-family: "游明朝", serif;
 }
 
-.section-title {
-    border-top: 1px solid #d5ddd3;
-}
-
 .inside-navi {
     width: 80%;
     display: inline-block;
@@ -72,4 +67,26 @@ section {
     box-sizing: border-box;
     text-align: left;
     vertical-align: top;
+}
+
+.navi {
+    margin: 0 0.5% 20px;
+    box-sizing: border-box;
+    text-align: center;
+    vertical-align: top;
+}
+
+.access-navi {
+    font-family: "游明朝", serif;
+}
+
+.navi-1 {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+li {
+    list-style: none;
 }
